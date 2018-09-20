@@ -1,0 +1,31 @@
+== Controller Firmware ==
+=== Version 20180918 ===
+* Download link '''[https://canaan.io/downloads/software/avalon921/openwrt/20180918/ Firmware - 20180918]'''
+* First controller's firmware for A921
+
+=== Next Testing ===
+* Notice: ONLY for testing purpose
+
+== MM Firmware ==
+=== Version 9211809-18aa250 ===
+* Download link '''[https://canaan.io/downloads/software/avalon921/mm/2018-09-19/ 2018-09-19]'''
+* First MM's firmware for A921
+
+=== Next Testing ===
+* Notice: ONLY for testing purpose
+
+== PMU Firmware ==
+=== Version 9C1809-2e7b2260 ===
+* Download link '''[https://canaan.io/downloads/software/avalon921/pmu/2018-09-10/ 2018-09-10]'''
+* First firmware for PMU921
+
+=== Next Testing ===
+* Notice: ONLY for testing purpose
+
+== Hash test Firmware ==
+=== Version 9211809-05dbbf0 ===
+* Download link '''[https://canaan.io/downloads/software/avalon921/hash_test/2018-09-12/ 2018-09-12]'''
+* First firmware for MM921 HASHTEST
+
+=== Next Testing ===
+* Notice: ONLY for testing purpose
