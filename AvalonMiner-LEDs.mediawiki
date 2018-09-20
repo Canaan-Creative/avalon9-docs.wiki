@@ -1,0 +1,73 @@
+== Machine LED (In Front) ==
+{| class="wikitable sortable" border="0"
+|+ 
+|-
+! LED Status
+! MEMO
+|- valign="top"
+| Blue
+| Working normally
+|- valign="top"
+| Yellow
+| Idle normally
+|- valign="top"
+| White
+| Turn on LED manually
+|- valign="top"
+| Red
+| Toohot/PG failed
+|}
+
+== 机器LED状态 (面板位置) ==
+{| class="wikitable sortable" border="0"
+|+ 
+|-
+! LED 状态
+! 含义
+|- valign="top"
+| 蓝色
+| 正常工作中
+|- valign="top"
+| 黄色
+| 空闲状态
+|- valign="top"
+| 白色
+| 手动点亮机器指示灯
+|- valign="top"
+| 红色
+| 过热或者PG异常
+|}
+
+== PMU LED (Inside) ==
+{| class="wikitable sortable" border="0"
+|+ 
+|-
+! LED Status
+! MEMO
+|- valign="top"
+| Green
+| Power good
+|- valign="top"
+| Red
+| Power not good
+|- valign="top"
+| Light off
+| Idle normally
+|}
+
+== PMU 指示灯(机器内部） ==
+{| class="wikitable sortable" border="0"
+|+ 
+|-
+! LED 状态
+! 含义
+|- valign="top"
+| 绿色
+| 供电正常
+|- valign="top"
+| 红色
+| 供电异常
+|- valign="top"
+| 灯灭
+| 空闲状态
+|}
