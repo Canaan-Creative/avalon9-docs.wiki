@@ -1,4 +1,9 @@
 == Controller Firmware ==
+=== Version 20181011 ===
+* Download link '''[https://canaan.io/downloads/software/avalon921/openwrt/20181011/ Firmware - 20181011]'''
+* Remove adjust voltage and frequency
+* Optimize smart speed parameters
+
 === Version 20180926 ===
 * Download link '''[https://canaan.io/downloads/software/avalon921/openwrt/20180926/ Firmware - 20180926]'''
 * Support reading ro register
